@@ -1,16 +1,25 @@
-# React + Vite
+<p align="center">
+  <img src=".github/logo.svg" width="480" alt="Clima">
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Clima
 
-Currently, two official plugins are available:
+Interface de consulta de clima em React: campo de busca por cidade com validação e cartão com as condições do tempo. Projeto de estudo de consumo de API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Stack
 
-## React Compiler
+- React com Vite
+- Lucide para os ícones
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Arquitetura
 
-## Expanding the ESLint configuration
+- `src/App.jsx`: busca, estados de carregamento e erro e cartão do resultado
+- `src/App.css` e `src/index.css`: estilos
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Comandos
+
+| Comando | Para que serve |
+| :-- | :-- |
+| `npm install` | instala as dependências |
+| `npm run dev` | sobe o app |
+| `npm run build` | gera a versão de produção |
